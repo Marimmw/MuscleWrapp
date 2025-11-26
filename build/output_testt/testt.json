@@ -1,0 +1,167 @@
+{
+	"body" : 
+	[
+		{
+			"body_name" : "zyl",
+			"body_parent_name" : "fix_space",
+			"position_relative_parent_coordinate" : 
+			[
+				0.0,
+				0.0,
+				0.0
+			],
+			"rotation_angle" : 0.0,
+			"rotation_axis_relative_parent_coordinate" : 
+			[
+				0.0,
+				0.0,
+				1.0
+			],
+			"shape" : 
+			{
+				"a" : 0.10000000000000001,
+				"b" : 0.10000000000000001,
+				"c" : 0.10000000000000001,
+				"length" : 0.20000000000000001,
+				"radius" : 0.10000000000000001,
+				"shape_name" : "cylinder"
+			}
+		},
+		{
+			"body_name" : "tor",
+			"body_parent_name" : "zyl",
+			"position_relative_parent_coordinate" : 
+			[
+				0.0,
+				0.0,
+				0.0
+			],
+			"rotation_angle" : -45.0,
+			"rotation_axis_relative_parent_coordinate" : 
+			[
+				-1.0,
+				0.0,
+				1.0
+			],
+			"shape" : 
+			{
+				"a" : 0.20000000000000001,
+				"b" : 0.10000000000000001,
+				"c" : 0.10000000000000001,
+				"length" : 0.20000000000000001,
+				"radius" : 0.15000000000000002,
+				"shape_name" : "torus"
+			}
+		}
+	],
+	"initial_guess" : 
+	{
+		"collision_check" : 1,
+		"mode_number" : 2,
+		"select_body" : "fix_space"
+	},
+	"ipoptsetting" : 
+	{
+		"hessian_approximation" : "limited-memory",
+		"linear_solver" : "mumps",
+		"max_iter" : 2000,
+		"print_level" : 0,
+		"tol" : 1e-08
+	},
+	"joint" : 
+	[
+		{
+			"joint_name" : "cj",
+			"joint_type_name" : "revolute joint",
+			"move_setting" : 
+			[
+				[
+					[
+						0.0,
+						0.0,
+						10.0,
+						0.0
+					]
+				],
+				[],
+				[]
+			],
+			"position_relative_rotate_body" : 
+			[
+				0.0,
+				0.0,
+				0.0
+			],
+			"rotate_body_name" : "zyl",
+			"rotation_axis_relative_rotate_body" : 
+			[
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"joint_name" : "tj",
+			"joint_type_name" : "revolute joint",
+			"move_setting" : 
+			[
+				[
+					[
+						0.0,
+						70.0,
+						10.0,
+						0.0
+					]
+				],
+				[],
+				[]
+			],
+			"position_relative_rotate_body" : 
+			[
+				0.0,
+				0.0,
+				0.0
+			],
+			"rotate_body_name" : "tor",
+			"rotation_axis_relative_rotate_body" : 
+			[
+				1.0,
+				0.0,
+				0.0
+			]
+		}
+	],
+	"muscle" : 
+	[
+		{
+			"insertion_relative_body" : "zyl",
+			"muscle_name" : "tm",
+			"node_number" : 25,
+			"origin_relative_body" : "zyl",
+			"rho_insertion" : 
+			[
+				0.5,
+				0.0,
+				0.5
+			],
+			"rho_origin" : 
+			[
+				-0.5,
+				0.0,
+				-0.5
+			]
+		}
+	],
+	"name" : "testt",
+	"objective" : 
+	{
+		"length_constant" : 1.0,
+		"solvercase" : 0
+	},
+	"output_path" : "",
+	"postprocessing" : 
+	{
+		"tol" : 0.001
+	},
+	"save_interval" : 2
+}

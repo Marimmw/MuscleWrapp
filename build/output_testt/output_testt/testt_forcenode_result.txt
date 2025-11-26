@@ -1,0 +1,25 @@
+rotation_angle	 	 	0	1	2	3	4	5	6	7	8	9	10	
+tm	forcenode	1	0	0	0	0	0	0	0	0	0	0	0	
+tm	forcenode	2	0	0	0	0	0	0	0	0	0	0	0	
+tm	forcenode	3	0	0	0	0	0	0	0	0	0	0	0	
+tm	forcenode	4	0	0	0	0	0	0	0	0	0	0	0	
+tm	forcenode	5	0	0	0	0	0	0	0	0	0	0	0	
+tm	forcenode	6	0	0	0	0	0	0	0	0	0	0	0	
+tm	forcenode	7	0	0	0	0	0	0	0	0	0	0	0	
+tm	forcenode	8	0	0	0	0	0	0	0	0	0	0	0	
+tm	forcenode	9	0	0	0	0	0	0	0	0	0	0	0	
+tm	forcenode	10	0	0	0	0	0	0	0	0	0	0	0	
+tm	forcenode	11	0	0	0	0	0	0	0	0	0	0	0	
+tm	forcenode	12	0	0	0	0	0	0	0	0	0	0	0	
+tm	forcenode	13	0	0	0	0	0	0	0	0	0	0	0	
+tm	forcenode	14	0	0	0	0	0	0	0	0	0	0	0	
+tm	forcenode	15	0	0	0	0	0	0	0	0	0	0	0	
+tm	forcenode	16	0	0	0	0	0	0	0	0	0	0	0	
+tm	forcenode	17	0	0	0	0	0	0	0	0	0	0	0	
+tm	forcenode	18	0	0	0	0	0	0	0	0	0	0	0	
+tm	forcenode	19	0	0	0	0	0	0	0	0	0	0	0	
+tm	forcenode	20	0	0	0	0	0	0	0	0	0	0	0	
+tm	forcenode	21	0	0	0	0	0	0	0	0	0	0	0	
+tm	forcenode	22	0	0	0	0	0	0	0	0	0	0	0	
+tm	forcenode	23	0	0	0	0	0	0	0	0	0	0	0	
+tm	forcenode	24	0	0	0	0	0	0	0	0	0	0	0	

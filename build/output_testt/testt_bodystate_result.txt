@@ -1,0 +1,21 @@
+rotation_angle	 	 	initial	0	1	2	3	4	5	6	7	8	9	10	
+zyl	cylinder	a	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	
+zyl	cylinder	b	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	
+zyl	cylinder	c	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	
+zyl	cylinder	rotationaxis1	0	0	0	0	0	0	0	0	0	0	0	0	
+zyl	cylinder	rotationaxis2	0	0	0	0	0	0	0	0	0	0	0	0	
+zyl	cylinder	rotationaxis3	0	0	0	0	0	0	0	0	0	0	0	0	
+zyl	cylinder	rotationangle	0	0	0	0	0	0	0	0	0	0	0	0	
+zyl	cylinder	translationaxis1	0	0	0	0	0	0	0	0	0	0	0	0	
+zyl	cylinder	translationaxis2	0	0	0	0	0	0	0	0	0	0	0	0	
+zyl	cylinder	translationaxis3	0	0	0	0	0	0	0	0	0	0	0	0	
+tor	torus	a	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.2	
+tor	torus	b	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	
+tor	torus	c	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	
+tor	torus	rotationaxis1	0.707107	0.707107	0.769223	0.813335	0.845118	0.868378	0.88563	0.898539	0.908209	0.915367	0.920468	0.923743	
+tor	torus	rotationaxis2	0	0	-0.050309	-0.0913002	-0.125121	-0.153529	-0.177888	-0.199244	-0.218423	-0.236111	-0.252945	-0.269611	
+tor	torus	rotationaxis3	-0.707107	-0.707107	-0.636997	-0.574587	-0.519731	-0.471538	-0.428969	-0.391062	-0.356999	-0.326122	-0.297922	-0.272044	
+tor	torus	rotationangle	49.5175	49.5175	55.7423	62.4707	69.5966	77.0504	84.7861	92.7728	100.988	109.414	118.034	126.831	
+tor	torus	translationaxis1	0	0	0	0	0	0	0	0	0	0	0	0	
+tor	torus	translationaxis2	0	0	0	0	0	0	0	0	0	0	0	0	
+tor	torus	translationaxis3	0	0	0	0	0	0	0	0	0	0	0	0	

@@ -1,0 +1,21 @@
+rotation_angle	 	 	initial	0	1	2	3	4	5	6	7	8	9	10	
+zyl	ellipsoid	a	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.2	
+zyl	ellipsoid	b	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.2	
+zyl	ellipsoid	c	0.5	0.5	0.5	0.5	0.5	0.5	0.5	0.5	0.5	0.5	0.5	0.5	
+zyl	ellipsoid	rotationaxis1	0	0	0	0	0	0	0	0	0	0	0	0	
+zyl	ellipsoid	rotationaxis2	0	0	0	0	0	0	0	0	0	0	0	0	
+zyl	ellipsoid	rotationaxis3	1	1	1	1	1	1	1	1	1	1	1	1	
+zyl	ellipsoid	rotationangle	90	90	90	90	90	90	90	90	90	90	90	90	
+zyl	ellipsoid	translationaxis1	0	0	0	0	0	0	0	0	0	0	0	0	
+zyl	ellipsoid	translationaxis2	0	0	0	0	0	0	0	0	0	0	0	0	
+zyl	ellipsoid	translationaxis3	-0.5	-0.5	-0.5	-0.5	-0.5	-0.5	-0.5	-0.5	-0.5	-0.5	-0.5	-0.5	
+tor	torus	a	0.3	0.3	0.3	0.3	0.3	0.3	0.3	0.3	0.3	0.3	0.3	0.3	
+tor	torus	b	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	
+tor	torus	c	1	1	1	1	1	1	1	1	1	1	1	1	
+tor	torus	rotationaxis1	0	0	0.0608598	0.120827	0.17907	0.234869	0.28765	0.337005	0.382681	0.424572	0.46269	0.497137	
+tor	torus	rotationaxis2	0	0	0.0608598	0.120827	0.17907	0.234869	0.28765	0.337005	0.382681	0.424572	0.46269	0.497137	
+tor	torus	rotationaxis3	1	1	0.996289	0.985293	0.967403	0.943225	0.913518	0.879122	0.840899	0.799673	0.756199	0.711132	
+tor	torus	rotationangle	90	90	90.213	90.8489	91.8985	93.3471	95.1755	97.3612	99.8791	102.703	105.807	109.164	
+tor	torus	translationaxis1	0	0	0	0	0	0	0	0	0	0	0	0	
+tor	torus	translationaxis2	0	0	0	0	0	0	0	0	0	0	0	0	
+tor	torus	translationaxis3	0.35	0.35	0.35	0.35	0.35	0.35	0.35	0.35	0.35	0.35	0.35	0.35	

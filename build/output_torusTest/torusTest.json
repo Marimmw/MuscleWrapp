@@ -1,0 +1,85 @@
+{
+	"body" : 
+	[
+		{
+			"body_name" : "eb",
+			"body_parent_name" : "fix_space",
+			"position_relative_parent_coordinate" : 
+			[
+				0.0,
+				0.0,
+				0.0
+			],
+			"rotation_angle" : 0.0,
+			"rotation_axis_relative_parent_coordinate" : 
+			[
+				0.0,
+				0.0,
+				1.0
+			],
+			"shape" : 
+			{
+				"a" : 0.20000000000000001,
+				"b" : 0.20000000000000001,
+				"c" : 0.40000000000000002,
+				"length" : 0.80000000000000004,
+				"radius" : 0.20000000000000001,
+				"shape_name" : "ellipsoid"
+			}
+		},
+		{
+			"body_name" : "tb",
+			"body_parent_name" : "eb",
+			"position_relative_parent_coordinate" : 
+			[
+				0.0,
+				0.0,
+				-0.20000000000000001
+			],
+			"rotation_angle" : 45.0,
+			"rotation_axis_relative_parent_coordinate" : 
+			[
+				-1.0,
+				0.0,
+				1.0
+			],
+			"shape" : 
+			{
+				"a" : 0.20000000000000001,
+				"b" : 0.10000000000000001,
+				"c" : 0.10000000000000001,
+				"length" : 0.20000000000000001,
+				"radius" : 0.15000000000000002,
+				"shape_name" : "torus"
+			}
+		}
+	],
+	"initial_guess" : 
+	{
+		"collision_check" : 1,
+		"mode_number" : 2,
+		"select_body" : "fix_space"
+	},
+	"ipoptsetting" : 
+	{
+		"hessian_approximation" : "limited-memory",
+		"linear_solver" : "mumps",
+		"max_iter" : 2000,
+		"print_level" : 0,
+		"tol" : 1e-08
+	},
+	"joint" : [],
+	"muscle" : [],
+	"name" : "torusTest",
+	"objective" : 
+	{
+		"length_constant" : 1.0,
+		"solvercase" : 0
+	},
+	"output_path" : "",
+	"postprocessing" : 
+	{
+		"tol" : 0.001
+	},
+	"save_interval" : 0
+}

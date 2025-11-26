@@ -1,0 +1,59 @@
+{
+	"body" : 
+	[
+		{
+			"body_name" : "t",
+			"body_parent_name" : "fix_space",
+			"position_relative_parent_coordinate" : 
+			[
+				0.0,
+				0.0,
+				0.0
+			],
+			"rotation_angle" : 0.0,
+			"rotation_axis_relative_parent_coordinate" : 
+			[
+				0.0,
+				0.0,
+				1.0
+			],
+			"shape" : 
+			{
+				"a" : 0.0,
+				"b" : 0.0,
+				"c" : 0.0,
+				"length" : 0.0,
+				"radius" : 0.0,
+				"shape_name" : "torus"
+			}
+		}
+	],
+	"initial_guess" : 
+	{
+		"collision_check" : 1,
+		"mode_number" : 2,
+		"select_body" : "fix_space"
+	},
+	"ipoptsetting" : 
+	{
+		"hessian_approximation" : "limited-memory",
+		"linear_solver" : "mumps",
+		"max_iter" : 2000,
+		"print_level" : 0,
+		"tol" : 1e-08
+	},
+	"joint" : [],
+	"muscle" : [],
+	"name" : "t\n",
+	"objective" : 
+	{
+		"length_constant" : 1.0,
+		"solvercase" : 0
+	},
+	"output_path" : "",
+	"postprocessing" : 
+	{
+		"tol" : 0.001
+	},
+	"save_interval" : 0
+}
