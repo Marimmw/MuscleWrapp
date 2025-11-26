@@ -1,0 +1,244 @@
+{
+    "body": 
+    [
+        {
+            "body_name": "humerus",
+            "body_parent_name": "fix_space",
+            "position_relative_parent_coordinate": [
+                0.0,
+                0.63,
+                0.0
+            ],
+            "rotation_angle": 180.00000000000001,
+            "rotation_axis_relative_parent_coordinate": [
+                0.0,
+                1.0,
+                0.0
+            ],
+            "shape": {
+                "a": 0.028333333333333335,
+                "b": 0.028333333333333335,
+                "c": 0.17,
+                "length": 0.34,
+                "radius": 0.028333333333333335,
+                "shape_name": "ellipsoid"
+            }
+        },
+        {
+            "body_name": "radius",
+            "body_parent_name": "humerus",
+            "position_relative_parent_coordinate": [
+                0.0,
+                0.0,
+                0.32300000000000006
+            ],
+            "rotation_angle": 0.0,
+            "rotation_axis_relative_parent_coordinate": [
+                0.0,
+                0.0,
+                1.0
+            ],
+            "shape": {
+                "a": 0.019125000000000003,
+                "b": 0.019125000000000003,
+                "c": 0.15300000000000002,
+                "length": 0.30600000000000005,
+                "radius": 0.019125000000000003,
+                "shape_name": "ellipsoid"
+            }
+        },
+        {
+            "body_name": "carpals",
+            "body_parent_name": "radius",
+            "position_relative_parent_coordinate": [
+                0.0,
+                0.0,
+                0.18300000000000002
+            ],
+            "rotation_angle": 0.0,
+            "rotation_axis_relative_parent_coordinate": [
+                0.0,
+                0.0,
+                1.0
+            ],
+            "shape": {
+                "a": 0.027999999999999997,
+                "b": 0.009333333333333332,
+                "c": 0.03,
+                "length": 0.06,
+                "radius": 0.027999999999999997,
+                "shape_name": "ellipsoid"
+            }
+        },
+        {
+            "body_name": "mc_middle",
+            "body_parent_name": "carpals",
+            "position_relative_parent_coordinate": [
+                0.0,
+                0.0,
+                0.06341
+            ],
+            "rotation_angle": 0.0,
+            "rotation_axis_relative_parent_coordinate": [
+                0.0,
+                0.0,
+                1.0
+            ],
+            "shape": {
+                "a": 0.0066820000000000004,
+                "b": 0.0066820000000000004,
+                "c": 0.03341,
+                "length": 0.06682,
+                "radius": 0.0066820000000000004,
+                "shape_name": "ellipsoid"
+            }
+        },
+        {
+            "body_name": "pp_middle",
+            "body_parent_name": "mc_middle",
+            "position_relative_parent_coordinate": [
+                0.0,
+                0.0,
+                0.05595
+            ],
+            "rotation_angle": 0.0,
+            "rotation_axis_relative_parent_coordinate": [
+                0.0,
+                0.0,
+                1.0
+            ],
+            "shape": {
+                "a": 0.004508000000000001,
+                "b": 0.004508000000000001,
+                "c": 0.02254,
+                "length": 0.04508,
+                "radius": 0.004508000000000001,
+                "shape_name": "ellipsoid"
+            }
+        },
+        {
+            "body_name": "mp_middle",
+            "body_parent_name": "pp_middle",
+            "position_relative_parent_coordinate": [
+                0.0,
+                0.0,
+                0.03685
+            ],
+            "rotation_angle": 0.0,
+            "rotation_axis_relative_parent_coordinate": [
+                0.0,
+                0.0,
+                1.0
+            ],
+            "shape": {
+                "a": 0.0028620000000000004,
+                "b": 0.0028620000000000004,
+                "c": 0.014310000000000002,
+                "length": 0.028620000000000003,
+                "radius": 0.0028620000000000004,
+                "shape_name": "ellipsoid"
+            }
+        },
+        {
+            "body_name": "dp_middle",
+            "body_parent_name": "mp_middle",
+            "position_relative_parent_coordinate": [
+                0.0,
+                0.0,
+                0.02361
+            ],
+            "rotation_angle": 0.0,
+            "rotation_axis_relative_parent_coordinate": [
+                0.0,
+                0.0,
+                1.0
+            ],
+            "shape": {
+                "a": 0.0018600000000000003,
+                "b": 0.0018600000000000003,
+                "c": 0.009300000000000001,
+                "length": 0.018600000000000002,
+                "radius": 0.0018600000000000003,
+                "shape_name": "ellipsoid"
+            }
+        }
+    ],
+    "initial_guess" : 
+	{
+		"collision_check" : 1,
+		"mode_number" : 2,
+		"select_body" : "fix_space"
+	},
+	"ipoptsetting" : 
+	{
+		"hessian_approximation" : "limited-memory",
+		"linear_solver" : "mumps",
+		"max_iter" : 2000,
+		"print_level" : 0,
+		"tol" : 1e-08
+	},
+    "joint" : 
+	[
+		{
+			"joint_name" : "cmcMiddle",
+			"joint_type_name" : "revolute joint",
+			"move_setting" : 
+			[
+				[
+					[
+						0.0,
+						45.0,
+						0.0
+					]
+				]
+			],
+			"position_relative_rotate_body" : 
+			[
+				0.0,
+				0.0,
+				0.0
+			],
+			"rotate_body_name" : "pp_middle",
+			"rotation_axis_relative_rotate_body" : 
+			[
+				1.0,
+				0.0,
+				0.0
+			]
+		}
+	],
+
+    "muscle" : 
+	[
+		{
+			"insertion_relative_body" : "radius",
+			"muscle_name" : "flexorDigitorumSuperficialis",
+			"node_number" : 25,
+			"origin_relative_body" : "mp_middle",
+			"rho_insertion" : 
+			[
+				0.0,
+				0.0,
+				0.0
+			],
+			"rho_origin" : 
+			[
+				0.0,
+				0.0,
+				0.0
+			]
+		}
+	],
+	"name" : "simpleFingerTest",
+	"objective" : 
+	{
+		"length_constant" : 1.0,
+		"solvercase" : 0
+	},
+	"postprocessing" : 
+	{
+		"tol" : 0.01
+	},
+	"save_interval" : 1
+
+}

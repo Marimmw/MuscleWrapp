@@ -1,0 +1,462 @@
+{
+	"body" : 
+	[
+		{
+			"body_name" : "humerus",
+			"body_parent_name" : "fix_space",
+			"position_relative_parent_coordinate" : 
+			[
+				0.0,
+				0.0,
+				0.0
+			],
+			"rotation_angle" : 0.0,
+			"rotation_axis_relative_parent_coordinate" : 
+			[
+				1.0,
+				0.0,
+				0.0
+			],
+			"shape" : 
+			{
+				"a" : 0.028333333333333335,
+				"b" : 0.028333333333333335,
+				"c" : 0.17000000000000001,
+				"length" : 0.34000000000000002,
+				"radius" : 0.028333333333333335,
+				"shape_name" : "ellipsoid"
+			}
+		},
+		{
+			"body_name" : "radius",
+			"body_parent_name" : "humerus",
+			"position_relative_parent_coordinate" : 
+			[
+				0.0,
+				0.0,
+				-0.32300000000000001
+			],
+			"rotation_angle" : 0.0,
+			"rotation_axis_relative_parent_coordinate" : 
+			[
+				1.0,
+				0.0,
+				0.0
+			],
+			"shape" : 
+			{
+				"a" : 0.019125000000000003,
+				"b" : 0.019125000000000003,
+				"c" : 0.15300000000000002,
+				"length" : 0.30600000000000005,
+				"radius" : 0.019125000000000003,
+				"shape_name" : "ellipsoid"
+			}
+		},
+		{
+			"body_name" : "carpals",
+			"body_parent_name" : "radius",
+			"position_relative_parent_coordinate" : 
+			[
+				0.0,
+				0.0,
+				-0.183
+			],
+			"rotation_angle" : 0.0,
+			"rotation_axis_relative_parent_coordinate" : 
+			[
+				1.0,
+				0.0,
+				0.0
+			],
+			"shape" : 
+			{
+				"a" : 0.027999999999999997,
+				"b" : 0.0093333333333333324,
+				"c" : 0.029999999999999999,
+				"length" : 0.059999999999999998,
+				"radius" : 0.018666666666666665,
+				"shape_name" : "ellipsoid"
+			}
+		},
+		{
+			"body_name" : "mc_middle",
+			"body_parent_name" : "carpals",
+			"position_relative_parent_coordinate" : 
+			[
+				0.0,
+				0.0,
+				-0.060000000000000053
+			],
+			"rotation_angle" : 0.0,
+			"rotation_axis_relative_parent_coordinate" : 
+			[
+				1.0,
+				0.0,
+				0.0
+			],
+			"shape" : 
+			{
+				"a" : 0.0066820000000000004,
+				"b" : 0.0066820000000000004,
+				"c" : 0.033410000000000002,
+				"length" : 0.066820000000000004,
+				"radius" : 0.0066820000000000004,
+				"shape_name" : "ellipsoid"
+			}
+		},
+		{
+			"body_name" : "pp_middle",
+			"body_parent_name" : "mc_middle",
+			"position_relative_parent_coordinate" : 
+			[
+				0.0,
+				0.0,
+				-0.055949999999999944
+			],
+			"rotation_angle" : 0.0,
+			"rotation_axis_relative_parent_coordinate" : 
+			[
+				1.0,
+				0.0,
+				0.0
+			],
+			"shape" : 
+			{
+				"a" : 0.0045080000000000007,
+				"b" : 0.0045080000000000007,
+				"c" : 0.022540000000000001,
+				"length" : 0.045080000000000002,
+				"radius" : 0.0045080000000000007,
+				"shape_name" : "ellipsoid"
+			}
+		},
+		{
+			"body_name" : "mp_middle",
+			"body_parent_name" : "pp_middle",
+			"position_relative_parent_coordinate" : 
+			[
+				0.0,
+				0.0,
+				-0.036850000000000049
+			],
+			"rotation_angle" : 0.0,
+			"rotation_axis_relative_parent_coordinate" : 
+			[
+				1.0,
+				0.0,
+				0.0
+			],
+			"shape" : 
+			{
+				"a" : 0.0028620000000000004,
+				"b" : 0.0028620000000000004,
+				"c" : 0.014310000000000002,
+				"length" : 0.028620000000000003,
+				"radius" : 0.0028620000000000004,
+				"shape_name" : "ellipsoid"
+			}
+		},
+		{
+			"body_name" : "dp_middle",
+			"body_parent_name" : "mp_middle",
+			"position_relative_parent_coordinate" : 
+			[
+				0.0,
+				0.0,
+				-0.02361000000000002
+			],
+			"rotation_angle" : 0.0,
+			"rotation_axis_relative_parent_coordinate" : 
+			[
+				1.0,
+				0.0,
+				0.0
+			],
+			"shape" : 
+			{
+				"a" : 0.0018600000000000003,
+				"b" : 0.0018600000000000003,
+				"c" : 0.009300000000000001,
+				"length" : 0.018600000000000002,
+				"radius" : 0.0018600000000000003,
+				"shape_name" : "ellipsoid"
+			}
+		}
+	],
+	"initial_guess" : 
+	{
+		"collision_check" : 1,
+		"mode_number" : 2,
+		"select_body" : "fix_space"
+	},
+	"ipoptsetting" : 
+	{
+		"hessian_approximation" : "limited-memory",
+		"linear_solver" : "mumps",
+		"max_iter" : 2000,
+		"print_level" : 0,
+		"tol" : 1e-08
+	},
+	"joint" : 
+	[
+		{
+			"joint_name" : "radius_joint",
+			"joint_type_name" : "revolute joint",
+			"move_setting" : 
+			[
+				[
+					[
+						0.0,
+						0.0,
+						0.0
+					]
+				]
+			],
+			"position_relative_rotate_body" : 
+			[
+				0.0,
+				0.0,
+				0.15300000000000002
+			],
+			"rotate_body_name" : "radius",
+			"rotation_axis_relative_rotate_body" : 
+			[
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"joint_name" : "carpals_joint",
+			"joint_type_name" : "revolute joint",
+			"move_setting" : 
+			[
+				[
+					[
+						0.0,
+						0.0,
+						0.0
+					]
+				]
+			],
+			"position_relative_rotate_body" : 
+			[
+				0.0,
+				0.0,
+				0.029999999999999999
+			],
+			"rotate_body_name" : "carpals",
+			"rotation_axis_relative_rotate_body" : 
+			[
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"joint_name" : "mc_middle_joint",
+			"joint_type_name" : "revolute joint",
+			"move_setting" : 
+			[
+				[
+					[
+						0.0,
+						0.0,
+						0.0
+					]
+				]
+			],
+			"position_relative_rotate_body" : 
+			[
+				0.0,
+				0.0,
+				-0.033410000000000002
+			],
+			"rotate_body_name" : "mc_middle",
+			"rotation_axis_relative_rotate_body" : 
+			[
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"joint_name" : "pp_middle_joint",
+			"joint_type_name" : "revolute joint",
+			"move_setting" : 
+			[
+				[
+					[
+						0.0,
+						50.0,
+						10.0,
+						0.0
+					]
+				],
+				[],
+				[]
+			],
+			"position_relative_rotate_body" : 
+			[
+				0.0,
+				0.0,
+				0.029222000000000001
+			],
+			"rotate_body_name" : "pp_middle",
+			"rotation_axis_relative_rotate_body" : 
+			[
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"joint_name" : "mp_middle_joint",
+			"joint_type_name" : "revolute joint",
+			"move_setting" : 
+			[
+				[
+					[
+						0.0,
+						30.0,
+						10.0,
+						0.0
+					]
+				],
+				[],
+				[]
+			],
+			"position_relative_rotate_body" : 
+			[
+				0.0,
+				0.0,
+				0.018818000000000001
+			],
+			"rotate_body_name" : "mp_middle",
+			"rotation_axis_relative_rotate_body" : 
+			[
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"joint_name" : "dp_middle_joint",
+			"joint_type_name" : "revolute joint",
+			"move_setting" : 
+			[
+				[
+					[
+						0.0,
+						30.0,
+						10.0,
+						0.0
+					]
+				],
+				[],
+				[]
+			],
+			"position_relative_rotate_body" : 
+			[
+				0.0,
+				0.0,
+				0.012161999999999999
+			],
+			"rotate_body_name" : "dp_middle",
+			"rotation_axis_relative_rotate_body" : 
+			[
+				1.0,
+				0.0,
+				0.0
+			]
+		}
+	],
+	"muscle" : 
+	[
+		{
+			"insertion_relative_body" : "pp_middle",
+			"muscle_name" : "dorsalInterossi2",
+			"node_number" : 25,
+			"origin_relative_body" : "mc_middle",
+			"rho_insertion" : 
+			[
+				0.0055999999999999999,
+				0.0026000000000000003,
+				0.01
+			],
+			"rho_origin" : 
+			[
+				-0.0047000000000000002,
+				0.0037000000000000002,
+				0.01
+			]
+		},
+		{
+			"insertion_relative_body" : "pp_middle",
+			"muscle_name" : "dorsalInterossi3",
+			"node_number" : 25,
+			"origin_relative_body" : "mc_middle",
+			"rho_insertion" : 
+			[
+				-0.0050000000000000001,
+				0.0028999999999999998,
+				0.016
+			],
+			"rho_origin" : 
+			[
+				-0.0037000000000000002,
+				0.0042000000000000006,
+				0.00095
+			]
+		},
+		{
+			"insertion_relative_body" : "mp_middle",
+			"muscle_name" : "flexorDigitorumSuperficialis",
+			"node_number" : 25,
+			"origin_relative_body" : "radius",
+			"rho_insertion" : 
+			[
+				-0.00033500000000000001,
+				-0.0022339999999999999,
+				0.0083359999999999997
+			],
+			"rho_origin" : 
+			[
+				0.0037499999999999999,
+				-0.002235,
+				-0.021139999999999992
+			]
+		},
+		{
+			"insertion_relative_body" : "mc_middle",
+			"muscle_name" : "extensorCarpiRadialisBrevis",
+			"node_number" : 25,
+			"origin_relative_body" : "humerus",
+			"rho_insertion" : 
+			[
+				-0.00058199999999999994,
+				0.011960000000000002,
+				0.027730000000000001
+			],
+			"rho_origin" : 
+			[
+				-0.039979999999999995,
+				-0.0042940000000000001,
+				-0.33679999999999999
+			]
+		}
+	],
+	"name" : "simpleFingerTest",
+	"objective" : 
+	{
+		"length_constant" : 1.0,
+		"solvercase" : 0
+	},
+	"output_path" : "/home/mariu/projects/muscle/example/",
+	"postprocessing" : 
+	{
+		"tol" : 0.01
+	},
+	"save_interval" : 1
+}

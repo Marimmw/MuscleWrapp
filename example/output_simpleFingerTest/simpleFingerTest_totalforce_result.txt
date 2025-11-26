@@ -1,0 +1,5 @@
+rotation_angle	 	 	0	1	2	3	4	5	6	7	8	9	10	
+dorsalInterossi2	totalforce	1	0	0	0	0	0	0	0	0	0	0	0	
+dorsalInterossi3	totalforce	1	0	0	0	0	0	0	0	0	0	0	0	
+flexorDigitorumSuperficialis	totalforce	1	0	0.437999	0.476388	0.468168	0.675344	0.634841	0.573268	0.444028	0.268828	0.0433721	0	
+extensorCarpiRadialisBrevis	totalforce	1	0	0	0	0	0	0	0	0	0	0	0	

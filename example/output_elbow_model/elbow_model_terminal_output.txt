@@ -1,0 +1,499 @@
+
+******************************************************************************
+This program contains Ipopt, a library for large-scale nonlinear optimization.
+ Ipopt is released as open source code under the Eclipse Public License (EPL).
+         For more information visit http://projects.coin-or.org/Ipopt
+******************************************************************************
+
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   4.00us (  4.00us)   3.56us (  3.56us)         1
+       nlp_g  |  26.00us ( 26.00us)  26.65us ( 26.65us)         1
+  nlp_grad_f  | 204.00us (102.00us) 207.58us (103.79us)         2
+   nlp_jac_g  |  86.00us ( 43.00us)  87.57us ( 43.78us)         2
+       total  |   3.92ms (  3.92ms)   3.98ms (  3.98ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  75.00us (  2.59us)  75.06us (  2.59us)        29
+       nlp_g  | 845.00us ( 29.14us) 843.86us ( 29.10us)        29
+  nlp_grad_f  |  24.00us (  4.00us)  22.58us (  3.76us)         6
+   nlp_jac_g  |   1.26ms ( 46.70us)   1.31ms ( 48.58us)        27
+       total  |  75.52ms ( 75.52ms)  78.97ms ( 78.97ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  19.00us (  4.75us)  19.63us (  4.91us)         4
+       nlp_g  | 329.00us ( 82.25us) 332.48us ( 83.12us)         4
+  nlp_grad_f  |  27.00us (  5.40us)  27.06us (  5.41us)         5
+   nlp_jac_g  | 344.00us ( 68.80us) 352.72us ( 70.54us)         5
+       total  |  13.03ms ( 13.03ms)  13.19ms ( 13.19ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  57.00us (  2.59us)  56.69us (  2.58us)        22
+       nlp_g  | 582.00us ( 26.45us) 584.33us ( 26.56us)        22
+  nlp_grad_f  |  28.00us (  4.00us)  26.17us (  3.74us)         7
+   nlp_jac_g  | 839.00us ( 44.16us) 863.92us ( 45.47us)        19
+       total  |  61.66ms ( 61.66ms)  62.35ms ( 62.35ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  87.00us (  3.95us)  86.10us (  3.91us)        22
+       nlp_g  |   1.03ms ( 46.91us)   1.04ms ( 47.30us)        22
+  nlp_grad_f  |  45.00us (  5.00us)  45.74us (  5.08us)         9
+   nlp_jac_g  |   1.44ms ( 72.15us)   1.48ms ( 73.81us)        20
+       total  |  96.34ms ( 96.34ms)  97.35ms ( 97.35ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  75.00us (  4.69us)  55.17us (  3.45us)        16
+       nlp_g  | 712.00us ( 44.50us) 727.32us ( 45.46us)        16
+  nlp_grad_f  |  41.00us (  5.86us)  38.44us (  5.49us)         7
+   nlp_jac_g  |   1.26ms ( 78.56us)   1.29ms ( 80.92us)        16
+       total  |  51.20ms ( 51.20ms)  51.61ms ( 51.61ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  71.00us (  3.74us)  54.26us (  2.86us)        19
+       nlp_g  | 656.00us ( 34.53us) 664.54us ( 34.98us)        19
+  nlp_grad_f  |  34.00us (  4.86us)  30.22us (  4.32us)         7
+   nlp_jac_g  | 995.00us ( 55.28us)   1.02ms ( 56.57us)        18
+       total  |  62.30ms ( 62.30ms)  62.85ms ( 62.85ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  52.00us (  2.89us)  50.70us (  2.82us)        18
+       nlp_g  | 572.00us ( 31.78us) 577.02us ( 32.06us)        18
+  nlp_grad_f  |  51.00us (  5.67us)  33.16us (  3.68us)         9
+   nlp_jac_g  | 851.00us ( 47.28us) 872.63us ( 48.48us)        18
+       total  |  57.01ms ( 57.01ms)  57.81ms ( 57.81ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  51.00us (  2.32us)  53.85us (  2.45us)        22
+       nlp_g  | 560.00us ( 25.45us) 567.49us ( 25.80us)        22
+  nlp_grad_f  |  24.00us (  3.43us)  24.13us (  3.45us)         7
+   nlp_jac_g  | 874.00us ( 41.62us) 896.87us ( 42.71us)        21
+       total  |  68.70ms ( 68.70ms)  69.65ms ( 69.65ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  36.00us (  2.00us)  36.40us (  2.02us)        18
+       nlp_g  | 474.00us ( 26.33us) 482.11us ( 26.78us)        18
+  nlp_grad_f  |  25.00us (  3.13us)  24.24us (  3.03us)         8
+   nlp_jac_g  | 618.00us ( 36.35us) 630.57us ( 37.09us)        17
+       total  |  35.40ms ( 35.40ms)  35.89ms ( 35.89ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  11.00us (  2.75us)   9.53us (  2.38us)         4
+       nlp_g  | 103.00us ( 25.75us) 105.77us ( 26.44us)         4
+  nlp_grad_f  |  21.00us (  4.20us)  18.66us (  3.73us)         5
+   nlp_jac_g  | 180.00us ( 36.00us) 185.38us ( 37.08us)         5
+       total  |   9.12ms (  9.12ms)   9.24ms (  9.24ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  58.00us (  2.76us)  44.21us (  2.11us)        21
+       nlp_g  | 505.00us ( 24.05us) 500.25us ( 23.82us)        21
+  nlp_grad_f  |  21.00us (  3.00us)  22.21us (  3.17us)         7
+   nlp_jac_g  | 730.00us ( 38.42us) 747.70us ( 39.35us)        19
+       total  |  52.17ms ( 52.17ms)  52.89ms ( 52.89ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   8.00us (  2.00us)   8.60us (  2.15us)         4
+       nlp_g  |  84.00us ( 21.00us)  84.87us ( 21.22us)         4
+  nlp_grad_f  |  13.00us (  2.60us)  13.76us (  2.75us)         5
+   nlp_jac_g  | 158.00us ( 31.60us) 160.12us ( 32.02us)         5
+       total  |   7.53ms (  7.53ms)   7.61ms (  7.61ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  33.00us (  1.94us)  37.02us (  2.18us)        17
+       nlp_g  | 391.00us ( 23.00us) 391.45us ( 23.03us)        17
+  nlp_grad_f  |  20.00us (  2.86us)  20.03us (  2.86us)         7
+   nlp_jac_g  | 572.00us ( 35.75us) 584.65us ( 36.54us)        16
+       total  |  41.82ms ( 41.82ms)  42.29ms ( 42.29ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   8.00us (  2.00us)   7.38us (  1.85us)         4
+       nlp_g  |  88.00us ( 22.00us)  88.20us ( 22.05us)         4
+  nlp_grad_f  |  14.00us (  2.80us)  13.66us (  2.73us)         5
+   nlp_jac_g  | 145.00us ( 29.00us) 148.29us ( 29.66us)         5
+       total  |   6.40ms (  6.40ms)   6.47ms (  6.47ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  50.00us (  2.17us)  52.80us (  2.30us)        23
+       nlp_g  | 560.00us ( 24.35us) 565.03us ( 24.57us)        23
+  nlp_grad_f  |  26.00us (  3.71us)  24.18us (  3.45us)         7
+   nlp_jac_g  | 864.00us ( 39.27us) 886.79us ( 40.31us)        22
+       total  |  66.02ms ( 66.02ms)  66.77ms ( 66.77ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   8.00us (  2.00us)   8.19us (  2.05us)         4
+       nlp_g  |  91.00us ( 22.75us)  92.55us ( 23.14us)         4
+  nlp_grad_f  |  15.00us (  3.00us)  15.17us (  3.03us)         5
+   nlp_jac_g  | 191.00us ( 38.20us) 196.23us ( 39.25us)         5
+       total  |   6.91ms (  6.91ms)   6.98ms (  6.98ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   7.00us (  1.75us)   7.18us (  1.80us)         4
+       nlp_g  |  85.00us ( 21.25us)  88.20us ( 22.05us)         4
+  nlp_grad_f  |  14.00us (  2.80us)  13.25us (  2.65us)         5
+   nlp_jac_g  | 137.00us ( 27.40us) 138.88us ( 27.78us)         5
+       total  |   6.60ms (  6.60ms)   6.69ms (  6.69ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   5.00us (  1.25us)   6.98us (  1.75us)         4
+       nlp_g  |  71.00us ( 17.75us)  73.13us ( 18.28us)         4
+  nlp_grad_f  |  15.00us (  3.00us)  14.36us (  2.87us)         5
+   nlp_jac_g  | 235.00us ( 47.00us) 241.65us ( 48.33us)         5
+       total  |   6.16ms (  6.16ms)   6.22ms (  6.22ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  35.00us (  1.67us)  34.69us (  1.65us)        21
+       nlp_g  | 374.00us ( 17.81us) 381.75us ( 18.18us)        21
+  nlp_grad_f  |  19.00us (  2.71us)  18.31us (  2.62us)         7
+   nlp_jac_g  | 544.00us ( 30.22us) 553.29us ( 30.74us)        18
+       total  |  41.42ms ( 41.42ms)  41.89ms ( 41.89ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   7.00us (  1.75us)   7.08us (  1.77us)         4
+       nlp_g  |  90.00us ( 22.50us)  90.83us ( 22.71us)         4
+  nlp_grad_f  |  14.00us (  2.80us)  13.25us (  2.65us)         5
+   nlp_jac_g  | 145.00us ( 29.00us) 145.76us ( 29.15us)         5
+       total  |   6.25ms (  6.25ms)   6.31ms (  6.31ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   7.00us (  1.75us)   7.08us (  1.77us)         4
+       nlp_g  |  71.00us ( 17.75us)  72.02us ( 18.01us)         4
+  nlp_grad_f  |  13.00us (  2.60us)  12.64us (  2.53us)         5
+   nlp_jac_g  | 137.00us ( 27.40us) 139.39us ( 27.88us)         5
+       total  |   6.27ms (  6.27ms)   6.33ms (  6.33ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   8.00us (  2.00us)   6.78us (  1.69us)         4
+       nlp_g  |  70.00us ( 17.50us)  71.51us ( 17.88us)         4
+  nlp_grad_f  |  12.00us (  2.40us)  13.25us (  2.65us)         5
+   nlp_jac_g  | 139.00us ( 27.80us) 141.91us ( 28.38us)         5
+       total  |   6.01ms (  6.01ms)   6.07ms (  6.07ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  33.00us (  1.74us)  31.25us (  1.64us)        19
+       nlp_g  | 364.00us ( 19.16us) 367.28us ( 19.33us)        19
+  nlp_grad_f  |  19.00us (  2.71us)  18.11us (  2.59us)         7
+   nlp_jac_g  | 473.00us ( 29.56us) 483.70us ( 30.23us)        16
+       total  |  28.64ms ( 28.64ms)  28.96ms ( 28.96ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  36.00us (  1.89us)  34.39us (  1.81us)        19
+       nlp_g  | 409.00us ( 21.53us) 416.44us ( 21.92us)        19
+  nlp_grad_f  |  20.00us (  2.86us)  18.71us (  2.67us)         7
+   nlp_jac_g  | 598.00us ( 31.47us) 613.27us ( 32.28us)        19
+       total  |  46.44ms ( 46.44ms)  46.97ms ( 46.97ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   6.00us (  1.50us)   6.58us (  1.64us)         4
+       nlp_g  |  74.00us ( 18.50us)  74.55us ( 18.64us)         4
+  nlp_grad_f  |  12.00us (  2.40us)  11.94us (  2.39us)         5
+   nlp_jac_g  | 143.00us ( 28.60us) 144.75us ( 28.95us)         5
+       total  |   6.42ms (  6.42ms)   6.48ms (  6.48ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   6.00us (  1.50us)   7.18us (  1.80us)         4
+       nlp_g  |  77.00us ( 19.25us)  77.58us ( 19.40us)         4
+  nlp_grad_f  |  13.00us (  2.60us)  12.54us (  2.51us)         5
+   nlp_jac_g  | 147.00us ( 29.40us) 166.49us ( 33.30us)         5
+       total  |   7.20ms (  7.20ms)   7.27ms (  7.27ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   7.00us (  1.75us)   7.89us (  1.97us)         4
+       nlp_g  | 116.00us ( 29.00us) 117.64us ( 29.41us)         4
+  nlp_grad_f  |  22.00us (  4.40us)  18.51us (  3.70us)         5
+   nlp_jac_g  | 372.00us ( 74.40us) 377.70us ( 75.54us)         5
+       total  |   6.53ms (  6.53ms)   6.60ms (  6.60ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   6.00us (  1.50us)   7.48us (  1.87us)         4
+       nlp_g  |  72.00us ( 18.00us)  73.01us ( 18.25us)         4
+  nlp_grad_f  |  14.00us (  2.80us)  12.83us (  2.57us)         5
+   nlp_jac_g  | 145.00us ( 29.00us) 147.08us ( 29.42us)         5
+       total  |   6.78ms (  6.78ms)   6.84ms (  6.84ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   6.00us (  1.50us)   6.56us (  1.64us)         4
+       nlp_g  |  70.00us ( 17.50us)  72.26us ( 18.07us)         4
+  nlp_grad_f  |  11.00us (  2.20us)  11.81us (  2.36us)         5
+   nlp_jac_g  | 138.00us ( 27.60us) 141.70us ( 28.34us)         5
+       total  |   6.23ms (  6.23ms)   6.28ms (  6.28ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   8.00us (  2.00us)   6.66us (  1.67us)         4
+       nlp_g  |  70.00us ( 17.50us)  71.05us ( 17.76us)         4
+  nlp_grad_f  |  12.00us (  2.40us)  12.11us (  2.42us)         5
+   nlp_jac_g  | 138.00us ( 27.60us) 138.87us ( 27.77us)         5
+       total  |   6.28ms (  6.28ms)   6.33ms (  6.33ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   6.00us (  1.50us)   6.76us (  1.69us)         4
+       nlp_g  |  76.00us ( 19.00us)  76.70us ( 19.18us)         4
+  nlp_grad_f  |  15.00us (  3.00us)  13.93us (  2.79us)         5
+   nlp_jac_g  | 153.00us ( 30.60us) 156.84us ( 31.37us)         5
+       total  |   6.13ms (  6.13ms)   6.18ms (  6.18ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   8.00us (  2.00us)   7.16us (  1.79us)         4
+       nlp_g  |  76.00us ( 19.00us)  77.81us ( 19.45us)         4
+  nlp_grad_f  |  13.00us (  2.60us)  13.32us (  2.66us)         5
+   nlp_jac_g  | 148.00us ( 29.60us) 150.98us ( 30.20us)         5
+       total  |   6.29ms (  6.29ms)   6.34ms (  6.34ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   7.00us (  1.75us)   7.06us (  1.77us)         4
+       nlp_g  |  71.00us ( 17.75us)  72.46us ( 18.12us)         4
+  nlp_grad_f  |  12.00us (  2.40us)  12.01us (  2.40us)         5
+   nlp_jac_g  | 142.00us ( 28.40us) 143.01us ( 28.60us)         5
+       total  |   6.11ms (  6.11ms)   6.16ms (  6.16ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   5.00us (  1.25us)   6.56us (  1.64us)         4
+       nlp_g  |  70.00us ( 17.50us)  71.15us ( 17.79us)         4
+  nlp_grad_f  |  13.00us (  2.60us)  11.91us (  2.38us)         5
+   nlp_jac_g  | 143.00us ( 28.60us) 145.23us ( 29.05us)         5
+       total  |   6.12ms (  6.12ms)   6.16ms (  6.16ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   6.00us (  1.50us)   6.56us (  1.64us)         4
+       nlp_g  |  70.00us ( 17.50us)  69.44us ( 17.36us)         4
+  nlp_grad_f  |  12.00us (  2.40us)  13.02us (  2.60us)         5
+   nlp_jac_g  | 138.00us ( 27.60us) 139.98us ( 28.00us)         5
+       total  |   5.88ms (  5.88ms)   5.93ms (  5.93ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  31.00us (  1.63us)  31.89us (  1.68us)        19
+       nlp_g  | 331.00us ( 17.42us) 332.95us ( 17.52us)        19
+  nlp_grad_f  |  25.00us (  2.27us)  24.93us (  2.27us)        11
+   nlp_jac_g  | 564.00us ( 29.68us) 576.38us ( 30.34us)        19
+       total  |  38.09ms ( 38.09ms)  38.44ms ( 38.44ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   7.00us (  1.75us)   6.76us (  1.69us)         4
+       nlp_g  |  69.00us ( 17.25us)  70.75us ( 17.69us)         4
+  nlp_grad_f  |  12.00us (  2.40us)  12.31us (  2.46us)         5
+   nlp_jac_g  | 145.00us ( 29.00us) 146.44us ( 29.29us)         5
+       total  |   6.11ms (  6.11ms)   6.16ms (  6.16ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  27.00us (  1.50us)  30.98us (  1.72us)        18
+       nlp_g  | 337.00us ( 18.72us) 340.11us ( 18.90us)        18
+  nlp_grad_f  |  18.00us (  2.25us)  19.98us (  2.50us)         8
+   nlp_jac_g  | 558.00us ( 31.00us) 567.49us ( 31.53us)        18
+       total  |  37.98ms ( 37.98ms)  38.32ms ( 38.32ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   8.00us (  2.00us)   6.76us (  1.69us)         4
+       nlp_g  |  71.00us ( 17.75us)  70.85us ( 17.71us)         4
+  nlp_grad_f  |  11.00us (  2.20us)  12.11us (  2.42us)         5
+   nlp_jac_g  | 137.00us ( 27.40us) 139.68us ( 27.94us)         5
+       total  |   6.08ms (  6.08ms)   6.12ms (  6.12ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   9.00us (  1.80us)   8.98us (  1.80us)         5
+       nlp_g  |  89.00us ( 17.80us)  89.32us ( 17.86us)         5
+  nlp_grad_f  |  15.00us (  2.50us)  14.63us (  2.44us)         6
+   nlp_jac_g  | 166.00us ( 27.67us) 168.64us ( 28.11us)         6
+       total  |   8.36ms (  8.36ms)   8.43ms (  8.43ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   7.00us (  1.75us)   6.66us (  1.67us)         4
+       nlp_g  |  73.00us ( 18.25us)  73.07us ( 18.27us)         4
+  nlp_grad_f  |  33.00us (  6.60us)  34.52us (  6.90us)         5
+   nlp_jac_g  | 164.00us ( 32.80us) 166.02us ( 33.20us)         5
+       total  |   6.27ms (  6.27ms)   6.32ms (  6.32ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  29.00us (  1.81us)  27.45us (  1.72us)        16
+       nlp_g  | 305.00us ( 19.06us) 307.82us ( 19.24us)        16
+  nlp_grad_f  |  38.00us (  4.22us)  58.03us (  6.45us)         9
+   nlp_jac_g  | 447.00us ( 29.80us) 453.65us ( 30.24us)        15
+       total  |  29.85ms ( 29.85ms)  30.12ms ( 30.12ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   8.00us (  2.00us)   7.47us (  1.87us)         4
+       nlp_g  |  75.00us ( 18.75us)  75.69us ( 18.92us)         4
+  nlp_grad_f  |  13.00us (  2.60us)  12.41us (  2.48us)         5
+   nlp_jac_g  | 141.00us ( 28.20us) 144.83us ( 28.97us)         5
+       total  |   6.49ms (  6.49ms)   6.54ms (  6.54ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  35.00us (  1.84us)  33.71us (  1.77us)        19
+       nlp_g  | 320.00us ( 16.84us) 322.55us ( 16.98us)        19
+  nlp_grad_f  |  19.00us (  2.38us)  19.18us (  2.40us)         8
+   nlp_jac_g  | 495.00us ( 30.94us) 506.44us ( 31.65us)        16
+       total  |  32.69ms ( 32.69ms)  32.99ms ( 32.99ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   9.00us (  2.25us)   7.07us (  1.77us)         4
+       nlp_g  |  71.00us ( 17.75us)  71.56us ( 17.89us)         4
+  nlp_grad_f  |  12.00us (  2.40us)  12.01us (  2.40us)         5
+   nlp_jac_g  | 144.00us ( 28.80us) 146.64us ( 29.33us)         5
+       total  |   6.21ms (  6.21ms)   6.26ms (  6.26ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  29.00us (  1.61us)  27.55us (  1.53us)        18
+       nlp_g  | 309.00us ( 17.17us) 310.85us ( 17.27us)        18
+  nlp_grad_f  |  20.00us (  2.50us)  20.19us (  2.52us)         8
+   nlp_jac_g  | 489.00us ( 30.56us) 496.95us ( 31.06us)        16
+       total  |  32.12ms ( 32.12ms)  32.41ms ( 32.41ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   8.00us (  2.00us)   6.85us (  1.71us)         4
+       nlp_g  |  74.00us ( 18.50us)  74.54us ( 18.63us)         4
+  nlp_grad_f  |  13.00us (  2.60us)  13.50us (  2.70us)         5
+   nlp_jac_g  | 149.00us ( 29.80us) 151.39us ( 30.28us)         5
+       total  |   6.58ms (  6.58ms)   6.62ms (  6.62ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  26.00us (  1.63us)  26.29us (  1.64us)        16
+       nlp_g  | 290.00us ( 18.12us) 290.90us ( 18.18us)        16
+  nlp_grad_f  |  20.00us (  2.50us)  18.53us (  2.32us)         8
+   nlp_jac_g  | 459.00us ( 28.69us) 463.94us ( 29.00us)        16
+       total  |  29.87ms ( 29.87ms)  30.08ms ( 30.08ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   5.00us (  1.25us)   6.65us (  1.66us)         4
+       nlp_g  |  69.00us ( 17.25us)  71.41us ( 17.85us)         4
+  nlp_grad_f  |  13.00us (  2.60us)  12.19us (  2.44us)         5
+   nlp_jac_g  | 139.00us ( 27.80us) 140.81us ( 28.16us)         5
+       total  |   6.04ms (  6.04ms)   6.07ms (  6.07ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  36.00us (  2.12us)  36.56us (  2.15us)        17
+       nlp_g  | 493.00us ( 29.00us) 496.58us ( 29.21us)        17
+  nlp_grad_f  |  22.00us (  3.14us)  21.96us (  3.14us)         7
+   nlp_jac_g  | 709.00us ( 41.71us) 720.19us ( 42.36us)        17
+       total  |  42.29ms ( 42.29ms)  42.60ms ( 42.60ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   8.00us (  2.00us)   8.06us (  2.01us)         4
+       nlp_g  |  83.00us ( 20.75us)  83.20us ( 20.80us)         4
+  nlp_grad_f  |  16.00us (  3.20us)  13.70us (  2.74us)         5
+   nlp_jac_g  | 175.00us ( 35.00us) 177.48us ( 35.50us)         5
+       total  |   6.83ms (  6.83ms)   6.87ms (  6.87ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  19.00us (  1.90us)  17.83us (  1.78us)        10
+       nlp_g  | 199.00us ( 19.90us) 202.36us ( 20.24us)        10
+  nlp_grad_f  |  26.00us (  2.36us)  25.69us (  2.34us)        11
+   nlp_jac_g  | 331.00us ( 30.09us) 337.43us ( 30.68us)        11
+       total  |  25.89ms ( 25.89ms)  26.07ms ( 26.07ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   6.00us (  1.50us)   6.45us (  1.61us)         4
+       nlp_g  |  71.00us ( 17.75us)  72.02us ( 18.01us)         4
+  nlp_grad_f  |  14.00us (  2.80us)  12.89us (  2.58us)         5
+   nlp_jac_g  | 139.00us ( 27.80us) 139.30us ( 27.86us)         5
+       total  |   5.92ms (  5.92ms)   5.95ms (  5.95ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  58.00us (  1.41us)  60.84us (  1.48us)        41
+       nlp_g  | 689.00us ( 16.80us) 691.68us ( 16.87us)        41
+  nlp_grad_f  |  40.00us (  2.22us)  41.00us (  2.28us)        18
+   nlp_jac_g  | 545.00us ( 30.28us) 555.20us ( 30.84us)        18
+       total  |  40.63ms ( 40.63ms)  40.91ms ( 40.91ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  10.00us (  2.50us)   9.67us (  2.42us)         4
+       nlp_g  |  80.00us ( 20.00us)  80.58us ( 20.14us)         4
+  nlp_grad_f  |  14.00us (  2.80us)  14.20us (  2.84us)         5
+   nlp_jac_g  | 155.00us ( 31.00us) 158.74us ( 31.75us)         5
+       total  |   6.58ms (  6.58ms)   6.62ms (  6.62ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  36.00us (  1.64us)  34.55us (  1.57us)        22
+       nlp_g  | 382.00us ( 17.36us) 381.45us ( 17.34us)        22
+  nlp_grad_f  |  45.00us (  2.81us)  43.71us (  2.73us)        16
+   nlp_jac_g  | 575.00us ( 28.75us) 585.41us ( 29.27us)        20
+       total  |  35.60ms ( 35.60ms)  37.11ms ( 37.11ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   9.00us (  2.25us)  10.07us (  2.52us)         4
+       nlp_g  | 168.00us ( 42.00us) 170.22us ( 42.56us)         4
+  nlp_grad_f  |  18.00us (  3.60us)  17.22us (  3.44us)         5
+   nlp_jac_g  | 208.00us ( 41.60us) 211.12us ( 42.22us)         5
+       total  |   7.84ms (  7.84ms)   7.89ms (  7.89ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  43.00us (  2.05us)  38.68us (  1.84us)        21
+       nlp_g  | 457.00us ( 21.76us) 462.53us ( 22.03us)        21
+  nlp_grad_f  |  19.00us (  2.71us)  18.43us (  2.63us)         7
+   nlp_jac_g  | 643.00us ( 35.72us) 652.70us ( 36.26us)        18
+       total  |  42.66ms ( 42.66ms)  42.96ms ( 42.96ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   6.00us (  1.50us)   7.25us (  1.81us)         4
+       nlp_g  |  72.00us ( 18.00us)  72.83us ( 18.21us)         4
+  nlp_grad_f  |  12.00us (  2.40us)  12.69us (  2.54us)         5
+   nlp_jac_g  | 153.00us ( 30.60us) 157.03us ( 31.41us)         5
+       total  |   5.94ms (  5.94ms)   5.98ms (  5.98ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   9.00us (  1.80us)   8.66us (  1.73us)         5
+       nlp_g  |  93.00us ( 18.60us)  93.37us ( 18.67us)         5
+  nlp_grad_f  |  17.00us (  2.83us)  16.12us (  2.69us)         6
+   nlp_jac_g  | 195.00us ( 32.50us) 196.72us ( 32.79us)         6
+       total  |   8.81ms (  8.81ms)   8.86ms (  8.86ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   9.00us (  2.25us)   6.85us (  1.71us)         4
+       nlp_g  |  76.00us ( 19.00us)  75.34us ( 18.84us)         4
+  nlp_grad_f  |  13.00us (  2.60us)  11.88us (  2.38us)         5
+   nlp_jac_g  | 166.00us ( 33.20us) 149.17us ( 29.83us)         5
+       total  |   6.06ms (  6.06ms)   6.13ms (  6.13ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  11.00us (  2.20us)  10.68us (  2.14us)         5
+       nlp_g  | 106.00us ( 21.20us) 106.87us ( 21.37us)         5
+  nlp_grad_f  |  16.00us (  2.67us)  16.82us (  2.80us)         6
+   nlp_jac_g  | 207.00us ( 34.50us) 212.43us ( 35.40us)         6
+       total  |  10.47ms ( 10.47ms)  10.54ms ( 10.54ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   7.00us (  1.75us)   6.95us (  1.74us)         4
+       nlp_g  |  70.00us ( 17.50us)  71.61us ( 17.90us)         4
+  nlp_grad_f  |  14.00us (  2.80us)  13.09us (  2.62us)         5
+   nlp_jac_g  | 138.00us ( 27.60us) 140.51us ( 28.10us)         5
+       total  |   5.95ms (  5.95ms)   5.99ms (  5.99ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  33.00us (  1.83us)  34.19us (  1.90us)        18
+       nlp_g  | 341.00us ( 18.94us) 345.29us ( 19.18us)        18
+  nlp_grad_f  |  22.00us (  3.14us)  21.42us (  3.06us)         7
+   nlp_jac_g  | 567.00us ( 31.50us) 577.17us ( 32.06us)        18
+       total  |  42.14ms ( 42.14ms)  42.37ms ( 42.37ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   8.00us (  2.00us)   6.94us (  1.73us)         4
+       nlp_g  |  75.00us ( 18.75us)  75.72us ( 18.93us)         4
+  nlp_grad_f  |  13.00us (  2.60us)  12.07us (  2.41us)         5
+   nlp_jac_g  | 193.00us ( 38.60us) 195.67us ( 39.13us)         5
+       total  |   6.66ms (  6.66ms)   6.69ms (  6.69ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  12.00us (  2.00us)  10.56us (  1.76us)         6
+       nlp_g  | 107.00us ( 17.83us) 108.19us ( 18.03us)         6
+  nlp_grad_f  |  17.00us (  2.43us)  16.79us (  2.40us)         7
+   nlp_jac_g  | 195.00us ( 27.86us) 196.78us ( 28.11us)         7
+       total  |  12.00ms ( 12.00ms)  12.04ms ( 12.04ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   8.00us (  2.00us)   8.85us (  2.21us)         4
+       nlp_g  | 297.00us ( 74.25us) 361.99us ( 90.50us)         4
+  nlp_grad_f  |  14.00us (  2.80us)  12.87us (  2.57us)         5
+   nlp_jac_g  | 164.00us ( 32.80us) 166.11us ( 33.22us)         5
+       total  |   6.51ms (  6.51ms)   6.54ms (  6.54ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  27.00us (  1.80us)  24.34us (  1.62us)        15
+       nlp_g  | 273.00us ( 18.20us) 276.02us ( 18.40us)        15
+  nlp_grad_f  |  19.00us (  2.38us)  19.91us (  2.49us)         8
+   nlp_jac_g  | 417.00us ( 27.80us) 425.63us ( 28.38us)        15
+       total  |  32.27ms ( 32.27ms)  32.44ms ( 32.44ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   6.00us (  1.50us)   6.44us (  1.61us)         4
+       nlp_g  |  70.00us ( 17.50us)  71.99us ( 18.00us)         4
+  nlp_grad_f  |  13.00us (  2.60us)  11.97us (  2.39us)         5
+   nlp_jac_g  | 138.00us ( 27.60us) 139.06us ( 27.81us)         5
+       total  |   5.92ms (  5.92ms)   5.94ms (  5.94ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   6.00us (  1.20us)   8.34us (  1.67us)         5
+       nlp_g  |  92.00us ( 18.40us)  93.81us ( 18.76us)         5
+  nlp_grad_f  |  14.00us (  2.33us)  15.18us (  2.53us)         6
+   nlp_jac_g  | 166.00us ( 27.67us) 169.63us ( 28.27us)         6
+       total  |   9.43ms (  9.43ms)   9.48ms (  9.48ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  41.00us (  1.71us)  41.63us (  1.73us)        24
+       nlp_g  | 452.00us ( 18.83us) 449.97us ( 18.75us)        24
+  nlp_grad_f  |  18.00us (  2.57us)  17.20us (  2.46us)         7
+   nlp_jac_g  | 644.00us ( 30.67us) 650.07us ( 30.96us)        21
+       total  |  49.78ms ( 49.78ms)  50.05ms ( 50.05ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   7.00us (  1.40us)   8.75us (  1.75us)         5
+       nlp_g  | 112.00us ( 22.40us) 112.52us ( 22.50us)         5
+  nlp_grad_f  |  14.00us (  2.33us)  14.68us (  2.45us)         6
+   nlp_jac_g  | 176.00us ( 29.33us) 178.28us ( 29.71us)         6
+       total  |   8.83ms (  8.83ms)   8.87ms (  8.87ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  47.00us (  2.14us)  51.18us (  2.33us)        22
+       nlp_g  | 540.00us ( 24.55us) 538.76us ( 24.49us)        22
+  nlp_grad_f  |  24.00us (  3.43us)  21.22us (  3.03us)         7
+   nlp_jac_g  | 936.00us ( 46.80us) 949.01us ( 47.45us)        20
+       total  |  63.57ms ( 63.57ms)  63.92ms ( 63.92ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  33.00us (  1.50us)  36.60us (  1.66us)        22
+       nlp_g  | 416.00us ( 18.91us) 429.66us ( 19.53us)        22
+  nlp_grad_f  |  20.00us (  2.86us)  18.80us (  2.69us)         7
+   nlp_jac_g  | 581.00us ( 30.58us) 594.76us ( 31.30us)        19
+       total  |  45.09ms ( 45.09ms)  45.34ms ( 45.34ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  40.00us (  1.74us)  39.92us (  1.74us)        23
+       nlp_g  | 444.00us ( 19.30us) 445.64us ( 19.38us)        23
+  nlp_grad_f  |  19.00us (  2.71us)  19.20us (  2.74us)         7
+   nlp_jac_g  | 608.00us ( 28.95us) 616.08us ( 29.34us)        21
+       total  |  48.62ms ( 48.62ms)  48.88ms ( 48.88ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  10.00us (  2.00us)   9.25us (  1.85us)         5
+       nlp_g  | 103.00us ( 20.60us) 104.37us ( 20.87us)         5
+  nlp_grad_f  |  16.00us (  2.67us)  15.08us (  2.51us)         6
+   nlp_jac_g  | 194.00us ( 32.33us) 196.58us ( 32.76us)         6
+       total  |   9.86ms (  9.86ms)   9.91ms (  9.91ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  50.00us (  1.85us)  51.28us (  1.90us)        27
+       nlp_g  | 710.00us ( 26.30us) 717.63us ( 26.58us)        27
+  nlp_grad_f  |  37.00us (  5.29us)  37.40us (  5.34us)         7
+   nlp_jac_g  | 911.00us ( 36.44us) 919.84us ( 36.79us)        25
+       total  |  65.04ms ( 65.04ms)  65.39ms ( 65.39ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |   8.00us (  1.60us)   9.04us (  1.81us)         5
+       nlp_g  |  99.00us ( 19.80us)  99.35us ( 19.87us)         5
+  nlp_grad_f  |  17.00us (  2.83us)  15.57us (  2.60us)         6
+   nlp_jac_g  | 180.00us ( 30.00us) 183.86us ( 30.64us)         6
+       total  |   8.90ms (  8.90ms)   8.94ms (  8.94ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  52.00us (  1.93us)  52.11us (  1.93us)        27
+       nlp_g  | 799.00us ( 29.59us) 811.43us ( 30.05us)        27
+  nlp_grad_f  |  24.00us (  3.00us)  22.99us (  2.87us)         8
+   nlp_jac_g  | 885.00us ( 32.78us) 896.97us ( 33.22us)        27
+       total  |  73.33ms ( 73.33ms)  73.61ms ( 73.61ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  25.00us (  1.67us)  67.17us (  4.48us)        15
+       nlp_g  | 318.00us ( 21.20us) 318.16us ( 21.21us)        15
+  nlp_grad_f  |  20.00us (  2.50us)  18.98us (  2.37us)         8
+   nlp_jac_g  | 534.00us ( 35.60us) 542.56us ( 36.17us)        15
+       total  |  30.31ms ( 30.31ms)  30.42ms ( 30.42ms)         1
+      solver  :   t_proc      (avg)   t_wall      (avg)    n_eval
+       nlp_f  |  56.00us (  1.87us)  56.73us (  1.89us)        30
+       nlp_g  | 756.00us ( 25.20us) 780.91us ( 26.03us)        30
+  nlp_grad_f  |  18.00us (  3.00us)  17.57us (  2.93us)         6
+   nlp_jac_g  | 991.00us ( 36.70us)   1.00ms ( 37.10us)        27
+       total  |  72.63ms ( 72.63ms)  72.91ms ( 72.91ms)         1
